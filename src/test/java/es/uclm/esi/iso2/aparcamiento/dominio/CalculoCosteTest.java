@@ -32,7 +32,8 @@ class CalculoCosteTest {
                 .calcularCoste(ENTRADA, ENTRADA.plusMinutes(30).plusSeconds(1)));
     }
 
-    // Unica forma de hacer falsa la decision (hasta > desde)
+    // Un bloque incluido por completo en el periodo gratuito
+    // permite comprobar la rama falsa de hasta > desde.
     @Test
     void bloqueCompletoGratuito() {
         Tarifa tarifa = new Tarifa(1440, new BigDecimal("0.05"), new BigDecimal("20.00"));
