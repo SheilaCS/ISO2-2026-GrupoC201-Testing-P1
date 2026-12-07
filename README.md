@@ -4,6 +4,8 @@ Problema 1 de la segunda parte del trabajo teórico de Ingeniería del Software 
 
 Enunciado: [docs/T2_ESP_2026-27v1.1.pdf](docs/T2_ESP_2026-27v1.1.pdf)
 
+Trabajo teórico: [docs/ISO2_2026_GrupoC201_Testing_P1.pdf](docs/ISO2_2026_GrupoC201_Testing_P1.pdf)
+
 ## Reparto por pasos
 
 | Paso | Qué se hace | Pareja |
